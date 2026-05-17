@@ -4,7 +4,7 @@ import requests
 app = Flask(__name__, static_folder="static")
 
 # Google API Key (Keep it secure)
-GOOGLE_API_KEY = "AIzaSyAZGTjgXWM9RtjA_OP6DEcdXEHLm49lbAg"  # Replace with your valid API key
+GOOGLE_API_KEY = "    "  # Replace with your valid API key
 
 @app.route('/')
 def home():
